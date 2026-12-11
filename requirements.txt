@@ -1,0 +1,9 @@
+google-adk==2.14.1
+google-genai==2.34.0
+litellm==1.109.1
+pillow==13.0.0
+numpy==2.4.6
+python-dotenv==1.2.4
+matplotlib==3.11.2
+ipython==9.19.1
+ipykernel==7.4.0

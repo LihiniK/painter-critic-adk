@@ -12,6 +12,45 @@ The objective is to investigate how two autonomous agents can collaborate to gen
 
 Both agents are ADK `LlmAgent` instances using Gemma 4 31B through the `LiteLlm` integration. ADK's `LoopAgent` controls the alternating turns. The process ends when the Critic requests termination or the maximum of 30 rounds is reached.
 
+
+## Assignment Deliverables
+
+All required assignment deliverables are included in this repository.
+
+| Deliverable | File or Location |
+|---|---|
+| Complete executable Python implementation | [main.py](main.py) |
+| Painter and Critic agent implementation | [agents.py](agents.py) |
+| Canvas and 30 drawing tools | [drawing_tools.py](drawing_tools.py) |
+| Model and experiment configuration | [config.py](config.py) |
+| Pinned dependencies | [requirements.txt](requirements.txt) |
+| Full Painter–Critic conversation log | [conversation_log.txt](outputs/v3/conversation_log.txt) |
+| All 19 intermediate artwork images | [Experiment outputs](outputs/v3/) |
+| Final retained artwork | [final_artwork.png](outputs/v3/final_artwork.png) |
+| Experiment statistics | [experiment_statistics.json](outputs/v3/experiment_statistics.json) |
+| Quality progression graph | [quality_progression.png](outputs/v3/quality_progression.png) |
+| Executed Jupyter Notebook and testing evidence | [test_submission.ipynb](test_submission.ipynb) |
+
+### Full Painter–Critic Conversation Log
+
+The complete conversation between the Painter and Critic agents across all 19 iterations is available here:
+
+**[View the full conversation log](outputs/v3/conversation_log.txt)**
+
+The log was automatically recorded during the standalone program execution and includes:
+
+- Painter drawing tool calls and arguments.
+- Drawing tool responses, including successful and failed operations.
+- Painter descriptions of the implemented refinements.
+- Critic evaluations and structured quality scores.
+- Critic strengths, weaknesses and recommendations.
+- Candidate acceptance and rejection decisions.
+- Retained artwork scores and rejection streaks.
+- Autonomous termination decision and final experiment summary.
+
+The complete log is provided rather than a selected or shortened transcript.
+
+
 ## 2. Drawing subject
 
 I chose a Finnish winter landscape at night because it combines natural shapes, atmospheric lighting, vegetation, snow and reflections. These features provide opportunities to evaluate both the initial composition and the effectiveness of iterative refinement.

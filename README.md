@@ -181,27 +181,24 @@ python -c "import google.adk; print(google.adk.__version__)"
 
 The assignment-required versions are pinned to `google-adk==2.14.1` and `litellm==1.109.1`. The expected ADK version is `2.14.1`.
 
+
 ### Model configuration
 
-Create a local `.env` file using `.env.example` as a template. Choose **one** of the following configurations and replace the placeholder with a valid key.
+The implementation uses the Gemma 4 31B model through the AWS Bedrock endpoint provided by the lecturer.
 
-**Option A — AWS Bedrock (lecturer-approved replacement endpoint, used for the reported experiment):**
+Create a local `.env` file using `.env.example` as a template and replace the placeholder with a valid API key.
 
-```ini
+```env
 MODEL_ID=google.gemma-4-31b
 API_BASE_URL=https://bedrock-mantle.eu-central-1.api.aws/openai/v1
 AWS_BEARER_TOKEN_BEDROCK=YOUR_API_KEY
 ```
 
-**Option B — Original Lehmus endpoint:**
+This configuration was used for all reported results of the final standalone experiment.
 
-```ini
-MODEL_ID=jwwqblcgkizlhxjjbkcp
-API_BASE_URL=https://api.lehmus-ai.oulu.fi/v1
-LEHMUS_API_KEY=YOUR_API_KEY
-```
+The temporary AWS API key has a limited validity period. Obtain a valid replacement from the lecturer if necessary.
 
-The temporary AWS key has a limited validity period; obtain a valid replacement from the lecturer if necessary. Neither API key is included in this repository. Do not commit `.env` or expose credentials in notebook cells or outputs.
+API credentials are not included in this repository. Do not commit the `.env` file or expose credentials in notebook cells or outputs.
 
 ### Run the standalone application
 

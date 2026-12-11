@@ -255,7 +255,7 @@ Open `test_submission.ipynb` in VS Code with the Jupyter extension or a compatib
 
 ## 7. Experimental results
 
-The final standalone Python implementation was executed on 11 December 2026 from a fresh Jupyter kernel in a separate Python process. The process completed with exit code 0.
+The final standalone Python implementation was executed from a fresh Jupyter kernel in a separate Python process. The process completed with exit code 0.
 
 | Metric | Result |
 | --- | ---: |
